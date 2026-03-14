@@ -1,0 +1,5 @@
+--cpu ARM7TDMI "startup.o" "lab5.o" 
+--strict --scatter "LAB5.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\LAB5.map" -o LAB5.axf

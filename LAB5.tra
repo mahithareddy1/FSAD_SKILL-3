@@ -1,0 +1,21 @@
+*** Creating Trace Output File 'LAB5.tra' Ok.
+### Preparing for ADS-LD.
+### Creating ADS-LD Command Line
+### List of Objects: adding '"startup.o"'
+### List of Objects: adding '"lab5.o"'
+### ADS-LD Command completed:
+--cpu ARM7TDMI "startup.o" "lab5.o" 
+--strict --scatter "LAB5.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\LAB5.map" -o LAB5.axf### Preparing Environment (PrepEnvAds)
+### ADS-LD Output File: 'LAB5.axf'
+### ADS-LD Command File: 'LAB5.lnp'
+### Checking for dirty Components...
+### Creating CmdFile 'LAB5.lnp', Handle=0x00001268
+### Writing '.lnp' file
+### ADS-LD Command file 'LAB5.lnp' is ready.
+### ADS-LD: About to start ADS-LD Thread.
+### ADS-LD: executed with 0 errors
+### Updating obj list
+### LDADS_file() completed.
